@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+桥梁工单/
+版本_*/
+任务.json
+*.mcb
+*.mct
+*.cdn
+*.Cml
+*.mrb
+*.doc
+*.docx
+*.pdf
+*.zip
+*.log
